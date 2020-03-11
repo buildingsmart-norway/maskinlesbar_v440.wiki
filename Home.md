@@ -13,4 +13,4 @@ Hele stien til bildet;
 ![Graph DB - full link](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Graphdb.png)
 
 Relativ sti til bildet;
-![Relativ sti](../../Pictures/Graphdb.png)
+![Relativ sti](/Pictures/Graphdb.png)
