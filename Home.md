@@ -251,7 +251,7 @@ Restriktioner för kardinaliteter (dvs hur många objekt av en viss typ som får
 
 Motsvarande i t ex Protege ser ut så här för klassen `v440:Byggverk`:
 
-![image-20200310133220598](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/image-20200310133220598.png)
+![image-20200310133220598](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/image-20200310133220598.png)
 
 
 
