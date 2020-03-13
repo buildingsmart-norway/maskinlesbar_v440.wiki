@@ -10,7 +10,7 @@ Ontologin för håndbok v440 har delats upp i två delar:
     - http://xmlns.com/foaf/spec/ (foaf)
     - http://purl.org/dc/terms (dcterms)
 - **v440-brudata-owl.ttl** innehåller definitioner av egenskaper enligt kapitel 7 (Brudata)  samt egenskapernas knytning til klasserna i v440-owl.ttl
-  - Namespace-uri : http://rdf.vegdata.no/v440-brudata-owl
+  - Namespace-uri : http://rdf.vegdata.no/V440/v440-brudata-owl
   - Namespace-prefix : v440bd
   - v440-brudata-owl.ttl importerar följande ontologier:
     - http://rdf.vegdata.no/V440/v440-owl (v440)
