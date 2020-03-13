@@ -43,7 +43,7 @@ where
 {
     ?property rdfs:domain ?class .
     ?property rdfs:label ?name .
-    v440:Vegbru rdfs:subClassOf* ?class.
+    ?v440:Vegbru rdfs:subClassOf* ?class.
     OPTIONAL {?property rdfs:range ?type .}
     OPTIONAL {?property rdfs:subPropertyOf*/rdfs:range ?type .}
 }
@@ -62,7 +62,7 @@ where
     ?property rdfs:domain ?class .
     ?property rdfs:label ?name .
     ?property rdfs:comment ?descr .
-    v440bd:Vegidentifisering rdfs:subClassOf* ?class.
+    ?v440bd:Vegidentifisering rdfs:subClassOf* ?class.
     OPTIONAL {?property rdfs:range ?type .}
     OPTIONAL {?property rdfs:subPropertyOf*/rdfs:range ?type .}
     OPTIONAL {?type rdf:type ?dt .}
