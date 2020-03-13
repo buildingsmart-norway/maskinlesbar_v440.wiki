@@ -298,7 +298,7 @@ Detta betyder alltså att en `v440bd:Akse` ska ha exakt en förekomst av `v440bd
 
 Att referera kodelister blir ingen skillnad mot ovan. För varje kodeliste (som är en klass, t ex `v440:Statisk_system`) så finns motsvarande owl:ObjectProperty (i detta fall `v440bd:StatiskSystem`). Eftersom det finns en mängd fördefinierade instanser av statiskt system så kan man referera någon av dessa, t ex:
 
-`:GrundegenskaperVanligBru_1`
-  `rdf:type v440bd:GrundegenskaperVanligBru ;`
-  `v440bd:StatiskSystem v440:Statisk_system_Kontinuerlig_system ;`
+`:GrundegenskaperVanligBru_1`<br>
+  `rdf:type v440bd:GrundegenskaperVanligBru ;`<br>
+  `v440bd:StatiskSystem v440:Statisk_system_Kontinuerlig_system ;`<br>
 `.`
