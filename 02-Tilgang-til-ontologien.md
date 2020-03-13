@@ -70,19 +70,18 @@ Nedan följer ett antal frågor som ger en uppfattning om hur ontologin kan hant
 
 #### Hämta innehåll i kodlista (exempel för v440:Vegdata_Kode_for_vegkategori)
 
-`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
-`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
-`prefix onto:<http://www.ontotext.com/>`
-`prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>`
-`prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>`
-`select distinct ?uri ?code ?name`
-`where`
-`{`
-    `?uri a v440:Vegdata_Kode_for_vegkategori .`
-    `?uri v440:kode ?code.`
-    `?uri rdfs:label ?name.`
-`}`
-```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+prefix onto:<http://www.ontotext.com/>
+prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>
+prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>
+select distinct ?uri ?code ?name
+where
+{
+    ?uri a v440:Vegdata_Kode_for_vegkategori .
+    ?uri v440:kode ?code.
+    ?uri rdfs:label ?name.
+}
 
 Kodexempel (C#)
 ---------------
@@ -118,6 +117,7 @@ För C# finns ett antal bibliotek. Ett av dessa är dotNetRDF (https://github.co
                 Console.WriteLine(ex.Message);
             }
         }
+
 ### Anrop av SPARQL endpoint
 
         private static void TestQuerySVVV440()
