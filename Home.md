@@ -1,6 +1,4 @@
-[TOC]
-
-Introduktion
+Introduksjon
 ============
 
 Detta dokument beskriver principer för digitaliseringen av *Håndbok v440* med
