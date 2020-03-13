@@ -141,7 +141,7 @@ Utgående från detta så har vi valt att bygga taxonomin på följande sätt:
 
 Taxonomin beskriver förhållande mellan generella och specifika begrepp medan meronomin beskriver hur olika delar kan sättas samman i en består-av struktur. Här har man stora möjligheter att i ontologin begränsa urvalet av delar som något kan bestå av. Dock har vi ännu så länge gjort detta enkelt, utan stora restriktioner. Grovt sett ser meronomin ut på följande sätt:
 
-![](../Pictures/v440-Meronomi.png)
+![](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/v440-Meronomi.png)
 
 Som synes är `v440:Byggverk` och `v440:Byggverksdel` länkade på två sätt, både via `v440bd:Type` och `v440bd:Hovedbyggverkstype`. Detta är för att en byggverksdel utgör hovedbyggverkstype när flera typer ingår i ett byggverk enligt v440 och vi vill kunna skilja på dessa. `v440:Byggverksdel` innehåller i sin tur `v440:Byggverkselement` via `v440bd:harElement`.
 
@@ -251,7 +251,7 @@ Restriktioner för kardinaliteter (dvs hur många objekt av en viss typ som får
 
 Motsvarande i t ex Protege ser ut så här för klassen `v440:Byggverk`:
 
-![image-20200310133220598](../Pictures/image-20200310133220598.png)
+![image-20200310133220598](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/image-20200310133220598.png)
 
 
 
@@ -259,11 +259,11 @@ Detta följer en annan syntax (Manchester syntax) och är mera praktisk och öve
 
 Den fullständiga beskrivningen av klassen `v440:Byggverk` ser ut så här (i Protege):
 
-![image-20200310134556059](../Pictures/image-20200310134556059.png)
+![image-20200310134556059](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/image-20200310134556059.png)
 
 Detta är alltså alla egenskaper som kan knytas till ett byggverk. Samtliga av dessa gäller även samtliga subklasser till byggverk. Eftersom t ex `v440:Vegbru` är en subklass till `v440:Byggverk` så gäller alltså detta även för vegbruer. En vegbru har dessutom ytterligare en egenskap som är unik för just vegbruer:
 
-![image-20200310134822712](../Pictures/image-20200310134822712.png)
+![image-20200310134822712](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/image-20200310134822712.png)
 
 Detta är alltså en egenskap som tillkommer för vegbru utöver de som angivits generellt för byggverk.
 
@@ -305,7 +305,7 @@ Enkla egenskaper kan användas direkt från en objektklass eller direkt från en
 
 Eller i protege:
 
-![image-20200310135500031](../Pictures/image-20200310135500031.png)
+![image-20200310135500031](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/image-20200310135500031.png)
 
 Detta betyder alltså att en `v440bd:Akse` ska ha exakt en förekomst av `v440bd:Aksenummer` samt exakt en förekomst av `v440bd:Spennvidde`
 
@@ -526,7 +526,7 @@ SELECT ?x **FROM** **<http://www.ontotext.com/implicit>** WHERE... : returnerar 
 
 Motsvarande funktionalitet finns i web-gränssnittet om man klickar på den ikon som markerats i bilden nedan:
 
-![](../Pictures/Graphdb.png)
+![](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/Graphdb.png)
 
 
 
