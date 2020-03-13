@@ -203,7 +203,7 @@ SELECT ?x **FROM** **<http://www.ontotext.com/implicit>** WHERE... : returnerar 
 
 Motsvarande funktionalitet finns i web-gränssnittet om man klickar på den ikon som markerats i bilden nedan:
 
-![](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/Graphdb.png)
+![](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Graphdb.png)
 
 
 
