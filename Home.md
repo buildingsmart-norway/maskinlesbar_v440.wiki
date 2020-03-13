@@ -3,3 +3,7 @@ hjelp av en ontologi utformet i samsvar med prinsipper for semantisk Web.
 
 Målgruppen er fremfor alt de som skal lese/anvende ontologien samt de som skal
 utvikle den videre.
+
+Eksempelmodell
+---------
+![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
