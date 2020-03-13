@@ -259,11 +259,11 @@ Detta följer en annan syntax (Manchester syntax) och är mera praktisk och öve
 
 Den fullständiga beskrivningen av klassen `v440:Byggverk` ser ut så här (i Protege):
 
-![image-20200310134556059](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/image-20200310134556059.png)
+![image-20200310134556059](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/image-20200310134556059.png)
 
 Detta är alltså alla egenskaper som kan knytas till ett byggverk. Samtliga av dessa gäller även samtliga subklasser till byggverk. Eftersom t ex `v440:Vegbru` är en subklass till `v440:Byggverk` så gäller alltså detta även för vegbruer. En vegbru har dessutom ytterligare en egenskap som är unik för just vegbruer:
 
-![image-20200310134822712](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/image-20200310134822712.png)
+![image-20200310134822712](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/image-20200310134822712.png)
 
 Detta är alltså en egenskap som tillkommer för vegbru utöver de som angivits generellt för byggverk.
 
@@ -305,7 +305,7 @@ Enkla egenskaper kan användas direkt från en objektklass eller direkt från en
 
 Eller i protege:
 
-![image-20200310135500031](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/image-20200310135500031.png)
+![image-20200310135500031](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/image-20200310135500031.png)
 
 Detta betyder alltså att en `v440bd:Akse` ska ha exakt en förekomst av `v440bd:Aksenummer` samt exakt en förekomst av `v440bd:Spennvidde`
 
