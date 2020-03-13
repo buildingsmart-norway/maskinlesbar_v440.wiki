@@ -1,7 +1,7 @@
 Nedladdning
 -----------
 
-Nedladdning av ontologi kan göras genom att använda ontologins URI, dvs http://rdf.vegdata.no/v440-owl eller http://rdf.vegdata.no/v440-brudata-owl med header *accept = text/turtle* (när andra format, t ex json-ld finns tillgängliga ska även motsvarande accept-headers fungera). Om man bara använder URI:n i en web-läsare eller använder *accept = text/html* fås en html-representation av ontologin. Ett kodexempel för nedladdning med C# visas nedan.
+Nedladdning av ontologi kan göras genom att använda ontologins URI, dvs http://rdf.vegdata.no/V440/v440-owl eller http://rdf.vegdata.no/V440/v440-brudata-owl med header *accept = text/turtle* (när andra format, t ex json-ld finns tillgängliga ska även motsvarande accept-headers fungera). Om man bara använder URI:n i en web-läsare eller använder *accept = text/html* fås en html-representation av ontologin. Ett kodexempel för nedladdning med C# visas nedan.
 
 SPARQL endpoint
 ---------------
