@@ -4,7 +4,7 @@ Struktur
 Ontologin för håndbok v440 har delats upp i två delar:
 
 - **v440-owl.ttl** innehåller klasser, klasstaxonomi (rdfs:subClassOf) samt kodlistor med innehåll
-  - Namespace-uri : http://rdf.vegdata.no/v440-owl
+  - Namespace-uri : http://rdf.vegdata.no/V440/v440-owl
   - Namespace-prefix : v440
   - v440-owl.ttl importerar följande ontologier:
     - http://xmlns.com/foaf/spec/ (foaf)
