@@ -140,61 +140,74 @@ Som synes är `v440:Byggverk` och `v440:Byggverksdel` länkade på två sätt, b
 
 Detta innebär att vi kan bygga en struktur enligt detta exempel:
 
-`:Vegbru_1`<br>
-  `rdf:type v440:Vegbru ;`<br>
-  `v440bd:Hovedbyggverkstype :Platebru_massiv_BH5_med_overliggende_forsterkning_1 ;`<br>
-  `v440bd:Type :Ribbeplatebru_1 ;`<br>
-`.`
-
-`:Platebru_massiv_BH5_med_overliggende_forsterkning_1`
-  `rdf:type v440:Platebru_massiv_BH5_med_overliggende_forsterkning ;`
-  `v440bd:harElement :Grunnen_Armert_jord_1 ;`
-`.`
-
-`:Grunnen_Armert_jord_1`
-  `rdf:type v440:Grunnen_Armert_jord ;`
-`.`
+```
+:Vegbru_1
+  rdf:type v440:Vegbru ;
+  v440bd:Hovedbyggverkstype :Platebru_massiv_BH5_med_overliggende_forsterkning_1 ;
+  v440bd:Type :Ribbeplatebru_1 ;
+.
+```
+```
+:Platebru_massiv_BH5_med_overliggende_forsterkning_1
+  rdf:type v440:Platebru_massiv_BH5_med_overliggende_forsterkning ;
+  v440bd:harElement :Grunnen_Armert_jord_1 ;
+.
+```
+```
+:Grunnen_Armert_jord_1
+  rdf:type v440:Grunnen_Armert_jord ;
+.
+```
 
 `v440bd:Hovedbyggverkstype`, `v440bd:Type` och `v440bd:harElement` är alla definierade som sub-properties till `basicsemantics:hasPart`. Detta innebär att en reasoner kan automatiskt härleda följande triples till de ovan:
 
-`:Vegbru_1`
-  `bs:hasPart :Platebru_massiv_BH5_med_overliggende_forsterkning_1, :Ribbeplatebru_1 ;`
-`.`
-
-`:Platebru_massiv_BH5_med_overliggende_forsterkning_1`
-  `bs:hasPart :Grunnen_Armert_jord_1 ;`
-`.`
+```
+:Vegbru_1
+  bs:hasPart :Platebru_massiv_BH5_med_overliggende_forsterkning_1, :Ribbeplatebru_1 ;
+.
+```
+```
+:Platebru_massiv_BH5_med_overliggende_forsterkning_1
+  bs:hasPart :Grunnen_Armert_jord_1 ;
+.
+```
 
 ### Kodlistor
 
 Kodlistor är listor av fördefinierade värden (eller koder), t ex för Statiskt system. Alla kodlisteklasser har en gemensam basklass `v440:Kodeliste`och är utformade på samma sätt men med olika innehåll. Kodlistan som helhet är definierad som en klass, t ex:
 
-`v440:Statisk_system`
-   `rdf:type owl:Class ;`
-   `v440:avsnitt "V-6" ;`
-   `v440:kapitel "V-6" ;`
-   `v440:kode "-" ;`
-   `rdfs:label "Statisk system"@no ;`
-   `rdfs:subClassOf :Kodeliste ;`
-`.`
+```
+v440:Statisk_system
+  rdf:type owl:Class ;
+  v440:avsnitt "V-6" ;
+  v440:kapitel "V-6" ;
+  v440:kode "-" ;
+  rdfs:label "Statisk system"@no ;
+  rdfs:subClassOf :Kodeliste ;
+.
+```
 
 Alla valbara värden (eller koder) är sedan definierade som instanser/medlemmar, i ontologin, av kodlisteklassen:
 
-`v440:Statisk_system_Fritt_opplagt_system`
-  `rdf:type :Statisk_system ;`
-  `v440:avsnitt "V-6.2" ;`
-  `v440:kapitel "V-6" ;`
-  `v440:kode "1"^^xsd:int ;`
-  `rdfs:label "Fritt opplagt system"@no ;`
-`.`
+```
+v440:Statisk_system_Fritt_opplagt_system
+  rdf:type :Statisk_system ;
+  v440:avsnitt "V-6.2" ;
+  v440:kapitel "V-6" ;
+  v440:kode "1"^^xsd:int ;
+  rdfs:label "Fritt opplagt system"@no ;
+.
+```
 
-`v440:Statisk_system_Kontinuerlig_system`
-  `rdf:type :Statisk_system ;`
-  `v440:avsnitt "V-6.2" ;`
-  `v440:kapitel "V-6" ;`
-  `v440:kode "2"^^xsd:int ;`
-  `rdfs:label "Kontinuerlig system"@no ;`
-`.`
+```
+v440:Statisk_system_Kontinuerlig_system
+  rdf:type :Statisk_system ;
+  v440:avsnitt "V-6.2" ;
+  v440:kapitel "V-6" ;
+  v440:kode "2"^^xsd:int ;
+  rdfs:label "Kontinuerlig system"@no ;
+.
+```
 
 `Osv...`
 
@@ -212,36 +225,39 @@ Vi har valt att definiera alla egenskaper och dess kopplingar till objekt i en s
 
 Den sammansatta egenskapen definieras som en klass enligt exempel nedan:
 
-`v440bd:Hoveddata_Bruidentifikasjon`
-  `rdf:type owl:Class ;`
-  `v440:kapitel "7.3" ;`
-  `rdfs:label "Hoveddata/Bruidentifikasjon"@no ;`
-  `rdfs:subClassOf v440bd:KompleksEgenskap ;`
-`.`
-
+```
+v440bd:Hoveddata_Bruidentifikasjon
+  rdf:type owl:Class ;
+  v440:kapitel "7.3" ;
+  rdfs:label "Hoveddata/Bruidentifikasjon"@no ;
+  rdfs:subClassOf v440bd:KompleksEgenskap ;
+.
+```
 För var och en av dessa klasser finns ett motsvarande owl:ObjectProperty, t ex:
 
-`v440bd:harBruidentifikasjon` (anm: kanske namnet skulle vara v440bd:harHoveddata_Bruidentifikasjon)
-  `rdf:type owl:ObjectProperty ;`
-  `v440:kapitel "7.3" ;`
-  `rdfs:domain v440:Byggverk ;`
-  `rdfs:label "Hoveddata/Bruidentifikasjon"@no ;`
-  `rdfs:range v440bd:Hoveddata_Bruidentifikasjon ;`
-  `rdfs:subPropertyOf bs:hasProperty ;`
-`.`
-
+```
+v440bd:harBruidentifikasjon (anm: kanske namnet skulle vara v440bd:harHoveddata_Bruidentifikasjon)
+  rdf:type owl:ObjectProperty ;
+  v440:kapitel "7.3" ;
+  rdfs:domain v440:Byggverk ;
+  rdfs:label "Hoveddata/Bruidentifikasjon"@no ;
+  rdfs:range v440bd:Hoveddata_Bruidentifikasjon ;
+  rdfs:subPropertyOf bs:hasProperty ;
+.
+```
 Som synes används `rdfs:domain` och `rdfs:range` för att koppla samman egenskapsklassen (`v440bd:Hoveddata_Bruidentifikasjon`) med objektklassen (`v440:Byggverk`). Detta görs konsekvent i ontologin. Detta anger alltså att en trippel med predikatet `v440bd:harBruidentifikasjon` har en instans av typen `v440:Byggverk` som subjekt och en instans av `v440bd:Hoveddata_Bruidentifikasjon` som objekt.
 
 Restriktioner för kardinaliteter (dvs hur många objekt av en viss typ som får förekomma för samma subjekt) specificeras i domän-klassen på följande sätt:
 
-`v440:Byggverk`
-  `rdfs:subClassOf [`
-      `rdf:type owl:Restriction ;`
-      `owl:cardinality "1"^^xsd:nonNegativeInteger ;`
-      `owl:onProperty v440bd:harBruidentifikasjon ;`
-    `] ;`
-`.`
-
+```
+v440:Byggverk
+  rdfs:subClassOf [
+      rdf:type owl:Restriction ;
+      owl:cardinality "1"^^xsd:nonNegativeInteger ;
+      owl:onProperty v440bd:harBruidentifikasjon ;
+    ] ;
+.
+```
 Motsvarande i t ex Protege ser ut så här för klassen `v440:Byggverk`:
 
 ![image-20200310133220598](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/image-20200310133220598.png)
@@ -264,37 +280,39 @@ Detta är alltså en egenskap som tillkommer för vegbru utöver de som angivits
 
 En enkel egenskap definieras med hjälp av owl:DatatypeProperty, t ex:
 
-`v440bd:Aksenummer`
-  `rdf:type owl:DatatypeProperty ;`
-  `rdfs:comment "Aksenummereringen skal normalt følge stigende kilometreringsretning på vegen og kan starte med 0 eller 1, men dersom oversiktstegning viser annen retning følges tegningen."@no ;`
-  `rdfs:domain v440bd:Akse ;`
-  `rdfs:label "Aksenummer"@no ;`
-  `rdfs:range xsd:integer ;`
-`.`
+```
+v440bd:Aksenummer
+  rdf:type owl:DatatypeProperty ;
+  rdfs:comment "Aksenummereringen skal normalt følge stigende kilometreringsretning på vegen og kan starte med 0 eller 1, men dersom oversiktstegning viser annen retning følges tegningen."@no ;
+  rdfs:domain v440bd:Akse ;
+  rdfs:label "Aksenummer"@no ;
+  rdfs:range xsd:integer ;
+.
+```
 
 Detta anger att egenskapen `v440:Aksenummer` ska ha ett heltalsvärde som objekt i en trippel eftersom `rdfs:range` hänvisar till `xsd:integer`.
 
 Enkla egenskaper kan användas direkt från en objektklass eller direkt från en egenskapsklass på samma sätt som beskrivits ovan. Om vi för fallet ovan tittar på definitionen av `v440bd:Akse` så ser den ut så här:
 
-`v440bd:Akse`
-  `rdf:type owl:Class ;`
-  `v440:kapitel "7.9.6" ;`
-  `rdfs:comment """Akser benyttes til å stedfeste beliggenheten av bruas hovedelementer og danner utgangspunktet for registrering av bæresystemets spennvidder. Akser må derfor angis slik at korrekte spennvidder blir registrert.`
-`Identifisering av akser skjer ved tildeling av et entydig aksenummer. Aksenummereringen skal normalt følge stigende kilometreringsretning på vegen og kan starte`
-`med 0 eller 1, men dersom oversiktstegning viser annen retning følges tegningen."""@no ;`
-  `rdfs:label "Akse"@no ;`
-  `rdfs:subClassOf v440bd:KompleksEgenskap ;`
-  `rdfs:subClassOf [`
-      `rdf:type owl:Restriction ;`
-      `owl:cardinality "1"^^xsd:nonNegativeInteger ;`
-      `owl:onProperty v440bd:Aksenummer ;`
-    `] ;`
-  `rdfs:subClassOf [`
-      `rdf:type owl:Restriction ;`
-      `owl:cardinality "1"^^xsd:nonNegativeInteger ;`
-      `owl:onProperty v440bd:Spennvidde ;`
-    `] ;`
-`.`
+```
+v440bd:Akse
+  rdf:type owl:Class ;
+  v440:kapitel "7.9.6" ;
+  rdfs:comment """Akser benyttes til å stedfeste beliggenheten av bruas hovedelementer og danner utgangspunktet for registrering av bæresystemets spennvidder. Akser må derfor angis slik at korrekte spennvidder blir registrert. Identifisering av akser skjer ved tildeling av et entydig aksenummer. Aksenummereringen skal normalt følge stigende kilometreringsretning på vegen og kan starte med 0 eller 1, men dersom oversiktstegning viser annen retning følges tegningen."""@no ;
+  rdfs:label "Akse"@no ;
+  rdfs:subClassOf v440bd:KompleksEgenskap ;
+  rdfs:subClassOf [
+      rdf:type owl:Restriction ;
+      owl:cardinality "1"^^xsd:nonNegativeInteger ;
+      owl:onProperty v440bd:Aksenummer ;
+    ] ;
+  rdfs:subClassOf [
+      rdf:type owl:Restriction ;
+      owl:cardinality "1"^^xsd:nonNegativeInteger ;
+      owl:onProperty v440bd:Spennvidde ;
+    ] ;
+.
+```
 
 Eller i protege:
 
@@ -306,7 +324,9 @@ Detta betyder alltså att en `v440bd:Akse` ska ha exakt en förekomst av `v440bd
 
 Att referera kodelister blir ingen skillnad mot ovan. För varje kodeliste (som är en klass, t ex `v440:Statisk_system`) så finns motsvarande owl:ObjectProperty (i detta fall `v440bd:StatiskSystem`). Eftersom det finns en mängd fördefinierade instanser av statiskt system så kan man referera någon av dessa, t ex:
 
-`:GrundegenskaperVanligBru_1`<br>
-  `rdf:type v440bd:GrundegenskaperVanligBru ;`<br>
-  `v440bd:StatiskSystem v440:Statisk_system_Kontinuerlig_system ;`<br>
-`.`
+```
+:GrundegenskaperVanligBru_1
+  rdf:type v440bd:GrundegenskaperVanligBru ;
+  v440bd:StatiskSystem v440:Statisk_system_Kontinuerlig_system ;
+.
+```
