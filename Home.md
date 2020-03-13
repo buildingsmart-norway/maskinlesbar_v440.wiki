@@ -1,5 +1,5 @@
-Detta dokument beskriver principer för digitaliseringen av *Håndbok v440* med
-hjälp av en ontologi utformad enligt principer för den semantiska webben.
+Denne Wikien beskriver prinsipper for digitaliseringen av *Håndbok v440* ved
+hjelp av en ontologi utformet i samsvar med prinsipper for semantisk Web.
 
-Målgruppen är framförallt de som ska läsa/använda ontologin samt de som ska
-utveckla den vidare.
+Målgruppen er fremfor alt de som skal lese/anvende ontologien samt de som skal
+utvikle den videre.
