@@ -1,1 +1,0 @@
-![](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/E39_footer.png)
