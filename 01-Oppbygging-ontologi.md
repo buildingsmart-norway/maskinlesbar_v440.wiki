@@ -37,7 +37,7 @@ För definitioner använder vi `rdfs:comment`. På samma sätt som med rdfs:labe
 För att bibehålla de koder som v440 anger för klasser, egenskaper och innehåll i kodlistor så har vi definierat ett eget `owl:annotationProperty`:
 
 `:kode`<br>
-`  	rdf:type owl:AnnotationProperty ;`<br>
+`rdf:type owl:AnnotationProperty ;`<br>
 `rdf:type owl:DatatypeProperty ;`<br>
 `rdfs:comment "Code according to handbook V440"@en ;`<br>
 `rdfs:comment "Kod enligt håndbok V440"@no ;`<br>
