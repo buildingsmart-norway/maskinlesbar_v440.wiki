@@ -1,6 +1,3 @@
-Introduksjon
-============
-
 Detta dokument beskriver principer för digitaliseringen av *Håndbok v440* med
 hjälp av en ontologi utformad enligt principer för den semantiska webben.
 
