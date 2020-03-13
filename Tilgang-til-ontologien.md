@@ -1,6 +1,3 @@
-Åtkomst av ontologin
-====================
-
 Nedladdning
 -----------
 
