@@ -17,59 +17,59 @@ SPARQL-protokollet körs över http och beskrivs bland annat här: https://www.w
 Nedan följer ett antal frågor som ger en uppfattning om hur ontologin kan hanteras via SPARQL.
 
 #### Alla klasser som är byggverk (alla nivåer - för endast första nivån ta bort '+')
-
-`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
-`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
-`prefix onto:<http://www.ontotext.com/>`
-`prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>`
-`prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>`
-`select distinct ?class ?code ?name`
-`where`
-`{`
-	`?class rdfs:subClassOf+ v440:Byggverk .`
-	`?class rdfs:label ?name .`
-	`?class v440:kode ?code .`
-`}`
-
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+prefix onto:<http://www.ontotext.com/>
+prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>
+prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>
+select distinct ?class ?code ?name
+where
+{
+	?class rdfs:subClassOf+ v440:Byggverk .
+	?class rdfs:label ?name .
+	?class v440:kode ?code .
+}
+```
 #### Hitta alla (relevanta) properties för en klass (exempel för v440:Vegbru)
-
-`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
-`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
-`prefix onto:<http://www.ontotext.com/>`
-`prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>`
-`prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>`
-`select distinct ?property ?name ?type`
-`where`
-`{`
-    `?property rdfs:domain ?class .`
-    `?property rdfs:label ?name .`
-    `v440:Vegbru rdfs:subClassOf* ?class.`
-    `OPTIONAL {?property rdfs:range ?type .}`
-    `OPTIONAL {?property rdfs:subPropertyOf*/rdfs:range ?type .}`
-`}`
-
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+prefix onto:<http://www.ontotext.com/>
+prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>
+prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>
+select distinct ?property ?name ?type
+where
+{
+    ?property rdfs:domain ?class .
+    ?property rdfs:label ?name .
+    v440:Vegbru rdfs:subClassOf* ?class.
+    OPTIONAL {?property rdfs:range ?type .}
+    OPTIONAL {?property rdfs:subPropertyOf*/rdfs:range ?type .}
+}
+```
 
 #### Hitta alla (relevanta) properties för ett komplext property (exempel för v440bd:Vegidentifisering)
-
-`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
-`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
-`prefix onto:<http://www.ontotext.com/>`
-`prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>`
-`prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>`
-`select distinct ?property ?name ?descr ?type`
-`where`
-`{`
-    `?property rdfs:domain ?class .`
-    `?property rdfs:label ?name .`
-    `?property rdfs:comment ?descr .`
-    `v440bd:Vegidentifisering rdfs:subClassOf* ?class.`
-    `OPTIONAL {?property rdfs:range ?type .}`
-    `OPTIONAL {?property rdfs:subPropertyOf*/rdfs:range ?type .}`
-    `OPTIONAL {?type rdf:type ?dt .}`
-`}`
-
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+prefix onto:<http://www.ontotext.com/>
+prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>
+prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>
+select distinct ?property ?name ?descr ?type
+where
+{
+    ?property rdfs:domain ?class .
+    ?property rdfs:label ?name .
+    ?property rdfs:comment ?descr .
+    v440bd:Vegidentifisering rdfs:subClassOf* ?class.
+    OPTIONAL {?property rdfs:range ?type .}
+    OPTIONAL {?property rdfs:subPropertyOf*/rdfs:range ?type .}
+    OPTIONAL {?type rdf:type ?dt .}
+}
+```
 #### Hämta innehåll i kodlista (exempel för v440:Vegdata_Kode_for_vegkategori)
-
+```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 prefix onto:<http://www.ontotext.com/>
@@ -82,7 +82,7 @@ where
     ?uri v440:kode ?code.
     ?uri rdfs:label ?name.
 }
-
+```
 Kodexempel (C#)
 ---------------
 
