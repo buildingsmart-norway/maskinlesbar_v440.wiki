@@ -36,50 +36,58 @@ För definitioner använder vi `rdfs:comment`. På samma sätt som med rdfs:labe
 
 För att bibehålla de koder som v440 anger för klasser, egenskaper och innehåll i kodlistor så har vi definierat ett eget `owl:annotationProperty`:
 
-`:kode`<br>
-`rdf:type owl:AnnotationProperty ;`<br>
-`rdf:type owl:DatatypeProperty ;`<br>
-`rdfs:comment "Code according to handbook V440"@en ;`<br>
-`rdfs:comment "Kod enligt håndbok V440"@no ;`<br>
-`rdfs:label "V440-kode"@no ;`<br>
-`rdfs:label "v440 code"@en ;`<br>
+```
+:kode
+  rdf:type owl:AnnotationProperty ;
+  rdf:type owl:DatatypeProperty ;
+  rdfs:comment "Code according to handbook V440"@en ;
+  rdfs:comment "Kod enligt håndbok V440"@no ;
+  rdfs:label "V440-kode"@no ;
+  rdfs:label "v440 code"@en ;
+```
 
 Detta innebär att vi till klasser och properties med hjälp av v440:kode kan knyta v440-kode. Ett exempel:
-`:Kassebru_konstant_hoyde_skra_vegger`
-  `rdf:type owl:Class ;`
-  `:avsnitt "V-6.1" ;`
-  `:kapitel "V-6" ;`
-  `**:kode "415"^^xsd:int ;**`
-  `rdfs:label "Kassebru, konstant høyde, skrå vegger"@no ;`
-  `rdfs:subClassOf :Kassebru_konstant_hoyde ;`
+```
+:Kassebru_konstant_hoyde_skra_vegger
+  rdf:type owl:Class ;
+  :avsnitt "V-6.1" ;
+  :kapitel "V-6" ;
+  **:kode "415"^^xsd:int ;**
+  rdfs:label "Kassebru, konstant høyde, skrå vegger"@no ;
+  rdfs:subClassOf :Kassebru_konstant_hoyde ;
+```
 
 Dessa koder finns i ontologin överallt där en kod definierats i v440.
 
 #### Andra referenser till handboken
 
 För att kunna hänvisa till kapitel och avsnitt i v440 så har vi även introducerat annotation properties för dessa:
-
-`:kapitel`
-  `rdf:type owl:AnnotationProperty ;`
-  `rdfs:comment "Kapitel i Håndbok v440"@no ;`
-  `rdfs:label "Kapitel"@no ;`
-`.`
-
-`:avsnitt`
-  `rdf:type owl:AnnotationProperty ;`
-  `rdfs:comment "Avsnitt i Håndbok v440"@no ;`
-  `rdfs:label "Avsnitt"@no ;`
-`.`
+```
+:kapitel
+  rdf:type owl:AnnotationProperty ;
+  rdfs:comment "Kapitel i Håndbok v440"@no ;
+  rdfs:label "Kapitel"@no ;
+.
+```
+```
+:avsnitt
+  rdf:type owl:AnnotationProperty ;
+  rdfs:comment "Avsnitt i Håndbok v440"@no ;
+  rdfs:label "Avsnitt"@no ;
+.
+```
 
 Exempel:
 
-`:Kassebru_konstant_hoyde_skra_vegger`
-  `rdf:type owl:Class ;`
-  `**:avsnitt "V-6.1" ;**`
-  `**:kapitel "V-6" ;**`
-  `:kode "415"^^xsd:int ;`
-  `rdfs:label "Kassebru, konstant høyde, skrå vegger"@no ;`
-  `rdfs:subClassOf :Kassebru_konstant_hoyde ;`
+```
+:Kassebru_konstant_hoyde_skra_vegger
+  rdf:type owl:Class ;
+  **:avsnitt "V-6.1" ;**
+  **:kapitel "V-6" ;**
+  :kode "415"^^xsd:int ;
+  rdfs:label "Kassebru, konstant høyde, skrå vegger"@no ;
+  rdfs:subClassOf :Kassebru_konstant_hoyde ;
+```
 
 ### Taxonomi (hierarki typ-av)
 
