@@ -36,14 +36,13 @@ För definitioner använder vi `rdfs:comment`. På samma sätt som med rdfs:labe
 
 För att bibehålla de koder som v440 anger för klasser, egenskaper och innehåll i kodlistor så har vi definierat ett eget `owl:annotationProperty`:
 
-`:kode`
-`  	rdf:type owl:AnnotationProperty ;`
-`rdf:type owl:DatatypeProperty ;`
-`rdfs:comment "Code according to handbook V440"@en ;`
-`rdfs:comment "Kod enligt håndbok V440"@no ;`
-`rdfs:label "V440-kode"@no ;`
-`
-  rdfs:label "v440 code"@en ;`
+`:kode`<br>
+`  	rdf:type owl:AnnotationProperty ;`<br>
+`rdf:type owl:DatatypeProperty ;`<br>
+`rdfs:comment "Code according to handbook V440"@en ;`<br>
+`rdfs:comment "Kod enligt håndbok V440"@no ;`<br>
+`rdfs:label "V440-kode"@no ;`<br>
+`rdfs:label "v440 code"@en ;`<br>
 
 Detta innebär att vi till klasser och properties med hjälp av v440:kode kan knyta v440-kode. Ett exempel:
 `:Kassebru_konstant_hoyde_skra_vegger`
@@ -133,10 +132,10 @@ Som synes är `v440:Byggverk` och `v440:Byggverksdel` länkade på två sätt, b
 
 Detta innebär att vi kan bygga en struktur enligt detta exempel:
 
-`:Vegbru_1`
-  `rdf:type v440:Vegbru ;`
-  `v440bd:Hovedbyggverkstype :Platebru_massiv_BH5_med_overliggende_forsterkning_1 ;`
-  `v440bd:Type :Ribbeplatebru_1 ;`
+`:Vegbru_1`<br>
+  `rdf:type v440:Vegbru ;`<br>
+  `v440bd:Hovedbyggverkstype :Platebru_massiv_BH5_med_overliggende_forsterkning_1 ;`<br>
+  `v440bd:Type :Ribbeplatebru_1 ;`<br>
 `.`
 
 `:Platebru_massiv_BH5_med_overliggende_forsterkning_1`
@@ -163,12 +162,12 @@ Detta innebär att vi kan bygga en struktur enligt detta exempel:
 Kodlistor är listor av fördefinierade värden (eller koder), t ex för Statiskt system. Alla kodlisteklasser har en gemensam basklass `v440:Kodeliste`och är utformade på samma sätt men med olika innehåll. Kodlistan som helhet är definierad som en klass, t ex:
 
 `v440:Statisk_system`
-  `rdf:type owl:Class ;`
-  `v440:avsnitt "V-6" ;`
-  `v440:kapitel "V-6" ;`
-  `v440:kode "-" ;`
-  `rdfs:label "Statisk system"@no ;`
-  `rdfs:subClassOf :Kodeliste ;`
+   `rdf:type owl:Class ;`
+   `v440:avsnitt "V-6" ;`
+   `v440:kapitel "V-6" ;`
+   `v440:kode "-" ;`
+   `rdfs:label "Statisk system"@no ;`
+   `rdfs:subClassOf :Kodeliste ;`
 `.`
 
 Alla valbara värden (eller koder) är sedan definierade som instanser/medlemmar, i ontologin, av kodlisteklassen:
