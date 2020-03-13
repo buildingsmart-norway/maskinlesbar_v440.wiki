@@ -18,18 +18,18 @@ Nedan följer ett antal frågor som ger en uppfattning om hur ontologin kan hant
 
 #### Alla klasser som är byggverk (alla nivåer - för endast första nivån ta bort '+')
 
-`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
-`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
-`prefix onto:<http://www.ontotext.com/>`
-`prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>`
-`prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>`
-`select distinct ?class ?code ?name`
-`where`
-`{`
-	`?class rdfs:subClassOf+ v440:Byggverk .`
-	`?class rdfs:label ?name .`
-	`?class v440:kode ?code .`
-`}`
+>`PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
+>`PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+>`prefix onto:<http://www.ontotext.com/>`
+>`prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>`
+>`prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>`
+>`select distinct ?class ?code ?name`
+>`where`
+>`{`
+>	`?class rdfs:subClassOf+ v440:Byggverk .`
+>	`?class rdfs:label ?name .`
+>	`?class v440:kode ?code .`
+>`}`
 
 #### Hitta alla (relevanta) properties för en klass (exempel för v440:Vegbru)
 
