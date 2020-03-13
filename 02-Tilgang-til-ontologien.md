@@ -181,25 +181,25 @@ Idealt så har man tillgång till en programvara som klarar att tolka dessa besk
 Mycket kortfattat går reasoning ut på att, baserat på definierad logik, härleda nya tripplar (inferred triples) baserat på redan existerande tripplar (asserted triples). Som ett enkelt exempel kan vi ha följande definierade tripplar (Asserted triples).
 
 **Asserted triples - Dataset:**
-
-`:obj_1 rdf:type ont1:MyClass .`
-`:obj_1 ont1:myProperty "123" .`
-
+```
+:obj_1 rdf:type ont1:MyClass .
+:obj_1 ont1:myProperty "123" .
+```
 **Asserted triples - Linking Rule Set:**
-
-`ont1:MyClass owl:equivalentClass ont2:AnotherClass .`
-`ont1:myProperty owl:equivalentProperty ont2:AnotherProperty .`
-
+```
+ont1:MyClass owl:equivalentClass ont2:AnotherClass .
+ont1:myProperty owl:equivalentProperty ont2:AnotherProperty .
+```
 En reasoner kan baserat på ovanstående härleda följande.
 
 **Inferred triples:**
-
-`:obj_1 rdf:type ont2:AnotherClass .`
-`:obj_1 ont2:AnotherProperty "123" .`
-
+```
+:obj_1 rdf:type ont2:AnotherClass .
+:obj_1 ont2:AnotherProperty "123" .
+```
 Den programvara som för närvarande används som triple store för v440 har inbyggd reasoning. Denna aktiveras eller avaktiveras i program genom att man lägger till följande i sin SPARQL-fråga:
 
-SELECT ?x **FROM** **<http://www.ontotext.com/explicit>** WHERE... : returnerar de tripplar som fördefinierats i databasen (asserted triples)
+```SELECT ?x **FROM** **<http://www.ontotext.com/explicit>** WHERE... ```: returnerar de tripplar som fördefinierats i databasen (asserted triples)
 
 SELECT ?x **FROM** **<http://www.ontotext.com/implicit>** WHERE... : returnerar de tripplar som härletts (inferred triples)
 
