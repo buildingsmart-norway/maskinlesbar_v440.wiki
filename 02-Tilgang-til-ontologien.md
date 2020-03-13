@@ -17,7 +17,7 @@ SPARQL-protokollet körs över http och beskrivs bland annat här: https://www.w
 Nedan följer ett antal frågor som ger en uppfattning om hur ontologin kan hanteras via SPARQL.
 
 #### Alla klasser som är byggverk (alla nivåer - för endast första nivån ta bort '+')
-```
+
 `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 `PREFIX owl: <http://www.w3.org/2002/07/owl#>`
 `prefix onto:<http://www.ontotext.com/>`
