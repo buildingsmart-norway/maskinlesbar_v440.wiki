@@ -83,7 +83,7 @@ where
     ?uri rdfs:label ?name.
 }
 ```
-Kodexempel (C#)
+## Kodexempel (C#)
 ---------------
 
 ### Inledning
@@ -170,6 +170,39 @@ Nedan visas även ett exempel på anrop av den SPARQL endpoint som erbjuds av DB
                 Console.WriteLine(ex.Message);
             }
         }
+
+## Kode eksempel (Python)
+### Introduksjon
+Det finnes også mange biblioteker for å jobbe med ontologier i Python. Eksempler er [RDFLib](https://rdflib.readthedocs.io/en/stable/) og [Owlready](https://pythonhosted.org/Owlready2/onto.html) som lar deg lage og jobbe med ontologier, samt egne biblioteker for å jobbe med sparql som eks. [SparqlWrapper](https://rdflib.github.io/sparqlwrapper/). Man kan også bruke kjente HTTP biblioteker slik som [Requests](https://requests.readthedocs.io/en/master/). 
+
+I følgende eksempler brukes sistnevnte. 
+
+### Lage en funksjon som søker v440 for et spesifikt konsept. 
+Den følgende koden er en funksjon som spør v440 endepunktet etter en spesifikk label. 
+
+```Python 
+def get_v440_uris(label):
+    url = "http://rdfspatial.vegdata.no:7200/repositories/V440"
+    query ="""SELECT ?uri ?label
+                WHERE {
+                ?uri rdfs:label ?label .
+                FILTER(?label="%s"@no)
+                }"""%label
+    r = requests.get(url, params = {"Accept": "application/json", 'query': query})
+    return r.json()["results"]["bindings"]
+```
+Kjører man denne med eks. "Underbygning" får man følgende resultat
+```Python
+get_v440_uris("Underbygning")
+
+[{'label': {'xml:lang': 'no', 'type': 'literal', 'value': 'Underbygning'},
+  'uri': {'type': 'uri',
+   'value': 'http://rdf.vegdata.no/v440-owl#Underbygning'}},
+ {'label': {'xml:lang': 'no', 'type': 'literal', 'value': 'Underbygning'},
+  'uri': {'type': 'uri',
+   'value': 'http://rdf.vegdata.no/V440/v440-owl#Underbygning'}}]
+```
+
 ## Länkning av andra ontologier
 
 ### Inledning
