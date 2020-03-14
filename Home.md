@@ -5,9 +5,11 @@ Målgruppen er fremfor alt de som skal lese/anvende ontologien samt de som skal
 utvikle den videre.
 
 <b>Midlertidig plassering dokumentasjon håndbok</b>
+
 [Håndbok V440@Markusplassen](http://markusplassen.no/v440/docs/)
 
 <b>Eksempelmodell</b>
+
 Enkel modell for testing er plassert her:
 [https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler)
 ---------
