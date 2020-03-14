@@ -4,7 +4,7 @@ hjelp av en ontologi utformet i samsvar med prinsipper for semantisk Web.
 Målgruppen er fremfor alt de som skal lese/anvende ontologien samt de som skal
 utvikle den videre.
 
-**Midlertidig plassering dokumentasjon håndbok:**<br>
+**Midlertidig plassering dokumentasjon håndbok V440:**<br>
 [Håndbok V440@Markusplassen](http://markusplassen.no/v440/docs/)
 
 **Enkel IFC-modell for testing er plassert her:**<br>
