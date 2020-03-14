@@ -4,10 +4,10 @@ hjelp av en ontologi utformet i samsvar med prinsipper for semantisk Web.
 Målgruppen er fremfor alt de som skal lese/anvende ontologien samt de som skal
 utvikle den videre.
 
-**Midlertidig plassering dokumentasjon håndbok ->**
+**Midlertidig plassering dokumentasjon håndbok:**<br>
 [Håndbok V440@Markusplassen](http://markusplassen.no/v440/docs/)
 
-**Enkel modell for testing er plassert her ->**
+**Enkel modell for testing er plassert her:**<br>
 [https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler)
 
 ![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
