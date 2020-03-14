@@ -7,7 +7,7 @@ utvikle den videre.
 **Midlertidig plassering dokumentasjon håndbok:**<br>
 [Håndbok V440@Markusplassen](http://markusplassen.no/v440/docs/)
 
-**Enkel modell for testing er plassert her:**<br>
+**Enkel IFC-modell for testing er plassert her:**<br>
 [https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler)
 
 ![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
