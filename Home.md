@@ -8,5 +8,7 @@ utvikle den videre.
 [Håndbok V440@Markusplassen](http://markusplassen.no/v440/docs/)
 
 ## Eksempelmodell
+Enkel modell for testing er plassert her:
+[https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler)
 ---------
 ![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
