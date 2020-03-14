@@ -4,9 +4,9 @@ hjelp av en ontologi utformet i samsvar med prinsipper for semantisk Web.
 Målgruppen er fremfor alt de som skal lese/anvende ontologien samt de som skal
 utvikle den videre.
 
-# Midlertidig plassering dokumentasjon håndbok
+## Midlertidig plassering dokumentasjon håndbok
 [Håndbok V440@Markusplassen](http://markusplassen.no/v440/docs/)
 
-# Eksempelmodell
+## Eksempelmodell
 ---------
 ![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
