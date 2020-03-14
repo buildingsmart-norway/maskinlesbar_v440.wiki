@@ -8,7 +8,7 @@ utvikle den videre.
 [http://markusplassen.no/v440/docs/](http://markusplassen.no/v440/docs/)
 
 # Alternativ
-<a href="http://markusplassen.no/v440/docs/" target="_blank">V440@Markusplassen</a>
+[<a href="http://markusplassen.no/v440/docs/"] (target="_blank">V440@Markusplassen</a>)
 
 # Eksempelmodell
 ---------
