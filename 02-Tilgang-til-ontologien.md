@@ -202,7 +202,30 @@ get_v440_uris("Underbygning")
   'uri': {'type': 'uri',
    'value': 'http://rdf.vegdata.no/V440/v440-owl#Underbygning'}}]
 ```
+Hvis man bruker denne og spør om "Søyle" får man ingenting tilbake. Modifiserer man den, får man langt flere svar.
 
+```Python
+def get_v440_uris(label):
+    url = "http://rdfspatial.vegdata.no:7200/repositories/V440"
+    query ="""SELECT ?uri ?label
+                WHERE {
+                ?uri rdfs:label ?label .
+                FILTER(STRSTARTS(?label,"%s"))
+                }"""%label
+    r = requests.get(url, params = {"Accept": "application/json", 'query': query})
+    return r.json()["results"]["bindings"]
+```
+Kjører og tester med "Søyle" som input
+```Python
+get_v440_uris("Søyle")
+
+[{'label': {'xml:lang': 'no', 'type': 'literal', 'value': 'Søyle/skive'},
+  'uri': {'type': 'uri',
+   'value': 'http://rdf.vegdata.no/v440-owl#Pilar_Soyle_skive'}},
+ {'label': {'xml:lang': 'no', 'type': 'literal', 'value': 'Søyle/skive'},
+  'uri': {'type': 'uri',
+   'value': 'http://rdf.vegdata.no/V440/v440-owl#Pilar_Soyle_skive'}}]
+```
 ## Länkning av andra ontologier
 
 ### Inledning
