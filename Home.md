@@ -5,7 +5,7 @@ Målgruppen er fremfor alt de som skal lese/anvende ontologien samt de som skal
 utvikle den videre.
 
 # Midlertidig plassering dokumentasjon håndbok
-![Håndbok V440@Markusplassen](http://markusplassen.no/v440/docs/)
+[Håndbok V440@Markusplassen](http://markusplassen.no/v440/docs/)
 
 # Eksempelmodell
 ---------
