@@ -16,11 +16,11 @@ Nedan följer ett antal frågor som ger en uppfattning om hur ontologin kan hant
 
 #### Alla klasser som är byggverk (alla nivåer - för endast första nivån ta bort '+')
 ```
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-prefix onto:<http://www.ontotext.com/>
-prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>
-prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix onto: <http://www.ontotext.com/>
+prefix v440: <http://rdf.vegdata.no/V440/v440-owl#>
+prefix v440bd: <http://rdf.vegdata.no/V440/v440-brudata-owl#>
 select distinct ?class ?code ?name
 where
 {
@@ -31,11 +31,11 @@ where
 ```
 #### Hitta alla (relevanta) properties för en klass (exempel för v440:Vegbru)
 ```
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-prefix onto:<http://www.ontotext.com/>
-prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>
-prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix onto: <http://www.ontotext.com/>
+prefix v440: <http://rdf.vegdata.no/V440/v440-owl#>
+prefix v440bd: <http://rdf.vegdata.no/V440/v440-brudata-owl#>
 select distinct ?property ?name ?type
 where
 {
@@ -49,11 +49,11 @@ where
 
 #### Hitta alla (relevanta) properties för ett komplext property (exempel för v440bd:Vegidentifisering)
 ```
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-prefix onto:<http://www.ontotext.com/>
-prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>
-prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix onto: <http://www.ontotext.com/>
+prefix v440: <http://rdf.vegdata.no/V440/v440-owl#>
+prefix v440bd: <http://rdf.vegdata.no/V440/v440-brudata-owl#>
 select distinct ?property ?name ?descr ?type
 where
 {
@@ -68,11 +68,11 @@ where
 ```
 #### Hämta innehåll i kodlista (exempel för v440:Vegdata_Kode_for_vegkategori)
 ```
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-prefix onto:<http://www.ontotext.com/>
-prefix v440:<http://www.vegvesen.no/def/test/v440-owl#>
-prefix v440bd:<http://www.vegvesen.no/def/test/v440-brudata-owl#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix onto: <http://www.ontotext.com/>
+prefix v440: <http://rdf.vegdata.no/V440/v440-owl#>
+prefix v440bd: <http://rdf.vegdata.no/V440/v440-brudata-owl#>
 select distinct ?uri ?code ?name
 where
 {
