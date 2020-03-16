@@ -6,9 +6,7 @@ Nedladdning av ontologi kan göras genom att använda ontologins URI, dvs http:/
 SPARQL endpoint
 ---------------
 
-Ett triple-store finns här: http://rdfspatial.vegdata.no/. Denna ger läsåtkomst via ett web-gränssnitt. Om man ska komma åt motsvarande SPARQL endpoint från ett program så gäller att man kompletterar URI:n med "/repositories/v440" . Den fullständiga URI:n för denna SPARQL endpoint blir alltså http://rdfspatial.vegdata.no/repositories/V440.
-
-Anm: För närvarande fungerar inte ovanstående adress utan man får lov att använda denna istället från program: http://npra.io:7200/repositories/V440
+Ett triple-store finns här: http://rdfspatial.vegdata.no:7200/. Denna ger läsåtkomst via ett web-gränssnitt. Om man ska komma åt motsvarande SPARQL endpoint från ett program så gäller att man kompletterar URI:n med "/repositories/v440" . Den fullständiga URI:n för denna SPARQL endpoint blir alltså http://rdfspatial.vegdata.no:7200/repositories/V440.
 
 SPARQL-protokollet körs över http och beskrivs bland annat här: https://www.w3.org/TR/sparql11-protocol/
 
