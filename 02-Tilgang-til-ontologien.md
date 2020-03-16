@@ -94,6 +94,8 @@ För C# finns ett antal bibliotek. Ett av dessa är dotNetRDF (https://github.co
         {
             try
             {
+                //System.Net.ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProtocolType.Tls11 | SecurityProtocolType.Tls;
+                var baseAddress = new Uri("http://rdf.vegdata.no/V440/v440-owl");
                 using (HttpClient client = new HttpClient())
                 {
                     client.DefaultRequestHeaders.Add("accept", "text/turtle");
@@ -123,17 +125,16 @@ För C# finns ett antal bibliotek. Ett av dessa är dotNetRDF (https://github.co
             try
             {
                 //Define a remote endpoint
-                SparqlRemoteEndpoint endpoint = new SparqlRemoteEndpoint(new Uri("http://npra.io:7200/repositories/V440"));
-                // Fungerar ej            SparqlRemoteEndpoint endpoint = new SparqlRemoteEndpoint(new Uri("http://rdfspatial.vegdata.no/repositories/V440"));
+                SparqlRemoteEndpoint endpoint = new SparqlRemoteEndpoint(new Uri("http://rdfspatial.vegdata.no:7200/repositories/V440"));
                 //Make a SELECT query against the Endpoint
-                SparqlResultSet results = endpoint.QueryWithResultSet("SELECT ?Class FROM <http://www.ontotext.com/explicit> WHERE {?Class rdfs:subClassOf <http://rdf.vegdata.no/v440-owl#Byggverk>}");
+                SparqlResultSet results = endpoint.QueryWithResultSet("SELECT ?Class FROM <http://www.ontotext.com/explicit> WHERE {?Class rdfs:subClassOf <http://rdf.vegdata.no/V440/v440-owl#Byggverk>}");
                 Console.WriteLine("Subklasser till Byggverk...");
                 foreach (SparqlResult result in results)
                 {
                     Console.WriteLine(result.Value("Class"));
                 }
                 Console.WriteLine("DESCRIBE v440:Vegbru...");
-                IGraph g = endpoint.QueryWithResultGraph("DESCRIBE <http://rdf.vegdata.no/v440-owl#Vegbru>");
+                IGraph g = endpoint.QueryWithResultGraph("DESCRIBE <http://rdf.vegdata.no/V440/v440-owl#Vegbru>");
                 foreach (Triple t in g.Triples)
                 {
                     Console.WriteLine(t.ToString());
