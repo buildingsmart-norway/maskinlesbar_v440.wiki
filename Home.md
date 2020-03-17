@@ -4,7 +4,7 @@ hjelp av en ontologi utformet i samsvar med prinsipper for semantisk Web.
 Målgruppen er først og fremst de som skal lese/anvende ontologien samt de som skal
 utvikle den videre.
 
-** Dokumentasjon håndbok V440:**<br>
+**Dokumentasjon håndbok V440:**<br>
 [http://rdf.vegdata.no/V440/handbok/doc/index.html](http://rdf.vegdata.no/V440/handbok/doc/index.html)
 
 **Enkel IFC-modell for testing er plassert her:**<br>
