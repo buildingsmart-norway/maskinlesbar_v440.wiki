@@ -1,7 +1,7 @@
-*Topbraid*
+*Topbraid Composer*
 --------
-Beskrivelse
-Link
+Verktøy for testing og spørring mot ontologier / databaser.
+[https://www.topquadrant.com/products/topbraid-composer/](https://www.topquadrant.com/products/topbraid-composer/)
 
 *Protegé*
 --------
