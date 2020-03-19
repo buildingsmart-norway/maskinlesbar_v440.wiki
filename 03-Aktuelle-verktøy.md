@@ -5,8 +5,8 @@ Link
 
 *Protegé*
 --------
-Beskrivelse
-Link
+Verktøy for å utforme ontologier, utviklet av Standford.<br>
+[https://protege.stanford.edu/](https://protege.stanford.edu/)
 
 *Postman*
 --------
