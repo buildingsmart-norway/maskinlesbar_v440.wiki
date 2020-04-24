@@ -6,9 +6,9 @@ Nedladdning av ontologi kan göras genom att använda ontologins URI, dvs http:/
 ### Eksempel fra nedlastning i Protegé
 1) Last ned og installer [Protegé](https://protege.stanford.edu/)
 2) Åpne og velg *Open from URL* fra File menyen 
-[protege1](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/protege1.png)
+![protege1](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/protege1.png)
 3) Lim inn "http://rdf.vegdata.no/V440/v440-owl.ttl" i adressefeltet (*NB* hvis du ikke spesifiserer ```.ttl``` fil vil du få en feilmelding.)
-[protege1](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/protege3.png)
+![protege1](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/protege3.png)
 
 SPARQL endpoint
 ---------------
