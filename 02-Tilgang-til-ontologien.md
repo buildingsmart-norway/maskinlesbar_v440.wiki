@@ -5,11 +5,11 @@ Nedladdning av ontologi kan göras genom att använda ontologins URI, dvs http:/
 
 ### Eksempel fra nedlastning i Protegé
 1) Last ned og installer [Protegé](https://protege.stanford.edu/)
-2) Åpne og velg *Open from URL* fra File menyen 
+2) Åpne og velg **Open from URL** fra File menyen (**NB** Ikke velg bare *Open* når du skal hente fra URI). 
 
 ![protege1](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/protege1.png)
 
-3) Lim inn "http://rdf.vegdata.no/V440/v440-owl.ttl" som URI i adressefeltet (*NB* hvis du ikke spesifiserer ```.ttl``` fil vil du få en feilmelding.)
+3) Lim inn "http://rdf.vegdata.no/V440/v440-owl.ttl" som URI i adressefeltet (**NB** hvis du ikke spesifiserer ```.ttl``` fil vil du få en feilmelding.)
 
 ![protege1](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/protege3.png)
 
