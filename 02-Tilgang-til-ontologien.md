@@ -182,7 +182,7 @@ Nedan visas även ett exempel på anrop av den SPARQL endpoint som erbjuds av DB
 
 
 #### SPARQL-spørring med dotNetRDF for å hente alle koder for klasser som arver fra Byggverkselement [laget av @espenshi fra EDR Medeso](https://github.com/espenshi)
-
+```
 using VDS.RDF;
 using VDS.RDF.Query;
 using VDS.RDF.Query.Builder;
@@ -228,9 +228,10 @@ public void GetV440Codes()
         Console.WriteLine($"URI: {result.Value(uri).ToString()} Code: {result.Value(code).ToString()} Label: {result.Value(name).ToString()}");
     }
 }
+```
 
 Dette skal resultere i følgende query:
-
+```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX v440: <http://rdf.vegdata.no/V440/v440-owl#>
@@ -242,7 +243,7 @@ SELECT ?uri ?code ?name WHERE
   ?uri rdfs:label ?name . 
   ?uri v440:kode ?code . 
 }
-
+```
 ## Kode eksempel (Python)
 ### Introduksjon
 Det finnes også mange biblioteker for å jobbe med ontologier i Python. Eksempler er [RDFLib](https://rdflib.readthedocs.io/en/stable/) og [Owlready](https://pythonhosted.org/Owlready2/onto.html) som lar deg lage og jobbe med ontologier, samt egne biblioteker for å jobbe med sparql som eks. [SparqlWrapper](https://rdflib.github.io/sparqlwrapper/). Man kan også bruke kjente HTTP biblioteker slik som [Requests](https://requests.readthedocs.io/en/master/). 
