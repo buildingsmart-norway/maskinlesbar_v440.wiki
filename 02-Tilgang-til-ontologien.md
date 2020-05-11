@@ -180,6 +180,69 @@ Nedan visas även ett exempel på anrop av den SPARQL endpoint som erbjuds av DB
             }
         }
 
+
+#### SPARQL-spørring med dotNetRDF for å hente alle koder for klasser som arver fra Byggverkselement [laget av @espenshi fra EDR Medeso](https://github.com/espenshi)
+
+using VDS.RDF;
+using VDS.RDF.Query;
+using VDS.RDF.Query.Builder;
+public void GetV440Codes()
+{
+    SparqlRemoteEndpoint endpoint = new SparqlRemoteEndpoint(new Uri("http://rdfspatial.vegdata.no:7200/repositories/V440"));
+
+    var prefixes = new NamespaceMapper(true);
+    prefixes.AddNamespace("rdfs", new Uri("http://www.w3.org/2000/01/rdf-schema#"));
+    prefixes.AddNamespace("owl", new Uri("http://www.w3.org/2002/07/owl#"));
+    prefixes.AddNamespace("v440", new Uri("http://rdf.vegdata.no/V440/v440-owl#"));
+    prefixes.AddNamespace("v440bd", new Uri("http://rdf.vegdata.no/V440/v440-brudata-owl#"));
+
+    string uri = "uri";
+    string code = "code";
+    string name = "name";
+    var queryBuilder = QueryBuilder
+        .Select(new string[] { uri, code, name })
+        .Where(
+            (triplePatternBuilder) =>
+            {
+                triplePatternBuilder
+                    .Subject(uri)
+                    .PredicateUri("rdfs:subClassOf+")
+                    .Object(new Uri("http://rdf.vegdata.no/V440/v440-owl#Byggverkselement"));
+                triplePatternBuilder
+                    .Subject(uri)
+                    .PredicateUri("rdfs:label")
+                    .Object(name);
+                triplePatternBuilder
+                    .Subject(uri)
+                    .PredicateUri("v440:kode")
+                    .Object(code);
+            });
+    queryBuilder.Prefixes = prefixes;
+
+    var query = queryBuilder.BuildQuery().ToString();
+
+    SparqlResultSet results = endpoint.QueryWithResultSet(query);
+            
+    foreach (SparqlResult result in results)
+    {
+        Console.WriteLine($"URI: {result.Value(uri).ToString()} Code: {result.Value(code).ToString()} Label: {result.Value(name).ToString()}");
+    }
+}
+
+Dette skal resultere i følgende query:
+
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX v440: <http://rdf.vegdata.no/V440/v440-owl#>
+PREFIX v440bd: <http://rdf.vegdata.no/V440/v440-brudata-owl#>
+
+SELECT ?uri ?code ?name WHERE
+{ 
+  ?uri rdfs:subClassOf+ v440:Byggverkselement . 
+  ?uri rdfs:label ?name . 
+  ?uri v440:kode ?code . 
+}
+
 ## Kode eksempel (Python)
 ### Introduksjon
 Det finnes også mange biblioteker for å jobbe med ontologier i Python. Eksempler er [RDFLib](https://rdflib.readthedocs.io/en/stable/) og [Owlready](https://pythonhosted.org/Owlready2/onto.html) som lar deg lage og jobbe med ontologier, samt egne biblioteker for å jobbe med sparql som eks. [SparqlWrapper](https://rdflib.github.io/sparqlwrapper/). Man kan også bruke kjente HTTP biblioteker slik som [Requests](https://requests.readthedocs.io/en/master/). 
