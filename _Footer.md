@@ -1,1 +1,1 @@
-Maskinlesbar V440 - Samarbeid mellom buildingSMART Norge og Statens Vegvesen
+Maskinlesbar V440 - Samarbeidsprosjekt mellom buildingSMART Norge og Statens Vegvesen
