@@ -12,7 +12,7 @@ utvikle den videre.
 
 ![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
 
-** Generell informasjon - Møter
+**Generell informasjon - Møter
 Link til Youtubevideo av frokostmøte "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel" (05.03.2020).
 
 https://youtu.be/vSesWj667Ck
