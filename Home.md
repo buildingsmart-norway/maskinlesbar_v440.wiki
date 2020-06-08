@@ -14,21 +14,21 @@ utvikle den videre.
 
 ## Generell informasjon - Møter<br>
 **Interoperate - Presentasjon TC211**<br>
-Link til Youtubevideo av Knut Jetlund, Statens vegvesen, sin gjennomgang av arbeidet TC211-basert arbeide i Statens Vegvesen. TC211 er ISO-komiteen som standardiserer digital geografisk informasjon. Presentasjonen ble avholdt i forbindelse med [openLAB|interoperate] knyttet til "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel", avholdt på Teams den 05.06.2020.<br>
+Link til Youtubevideo av Knut Jetlund, Statens vegvesen, sin gjennomgang av TC211-basert arbeide i Statens Vegvesen. TC211 er ISO-komiteen som standardiserer digital geografisk informasjon. Presentasjonen ble avholdt i forbindelse med [openLAB | interoperate] knyttet til "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel". Møtet ble avholdt på Teams den 05.06.2020.<br>
 https://youtu.be/-rBuWfAXStM
 ![Presentasjon TC211](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/e39_v440_knut_jetlund_tc211.png)
 
 **Interoperate - Arbeidsmøte 2**<br>
-Link til Youtubevideo av arbeidsmøte 2 i [openLAB|interoperate] knyttet til "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel", avholdt på Teams den 26.05.2020.<br>
+Link til Youtubevideo av arbeidsmøte 2 i [openLAB | interoperate] knyttet til prosjektet Maskinlesbar V440 og "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel". Møtet ble avholdt på Teams den 26.05.2020.<br>
 https://youtu.be/RvXkKO45rOU
 ![Arbeidsmøte 2](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/e39_v440_arbeidsmote_2.png)
 
 **Interoperate - Arbeidsmøte 1**<br>
-Link til Youtubevideo av arbeidsmøte 1 i [openLAB|interoperate] knyttet til "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel", avholdt på Teams den 30.04.2020.<br>
+Link til Youtubevideo av arbeidsmøte 1 i [openLAB | interoperate] knyttet til prosjektet Maskinlesbar V440 og "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel". Møtet ble avholdt på Teams den 30.04.2020.<br>
 https://youtu.be/IH7km7QgFUU
 ![Arbeidsmøte 1](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/e39_v440_arbeidsmote_1.png)
 
 **Introduksjon til prosjektet - Frokostmøte**<br>
-Link til Youtubevideo av frokostmøte som introduksjon til [openLAB|interoperate] knyttet til "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel", avholdt i lokalene til Bane NOR i Sandvika, den 05.03.2020.<br>
+Link til Youtubevideo av frokostmøte som introduksjon til [openLAB | interoperate] knyttet til prosjektet Maskinlesbar V440 og "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel". Frokostmøtet ble avholdt i lokalene til Bane NOR, prosjekt FRE16 KIM i Sandvika, den 05.03.2020.<br>
 https://youtu.be/vSesWj667Ck
 ![Frokostmøte](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/e39_v440_frokostmote.png)
