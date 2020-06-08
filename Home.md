@@ -12,4 +12,4 @@ utvikle den videre.
 
 ![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
 
-![https://github.com/buildingsmart-norway/maskinlesbar_v440#generell-informasjon](https://github.com/buildingsmart-norway/maskinlesbar_v440#generell-informasjon)
+(https://github.com/buildingsmart-norway/maskinlesbar_v440#generell-informasjon)
