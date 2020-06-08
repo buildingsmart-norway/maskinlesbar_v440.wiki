@@ -16,5 +16,5 @@ utvikle den videre.
 **Møte 1 - Frokostmøte**<br>
 Link til Youtubevideo av frokostmøte "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel" (05.03.2020).<br>
 https://youtu.be/vSesWj667Ck
-![Frokostmøte](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/E39_breakfast.png)
+![Frokostmøte](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/e39_v440_frokostmote.png)
 
