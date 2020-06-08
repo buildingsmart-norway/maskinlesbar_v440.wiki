@@ -7,7 +7,7 @@ utvikle den videre.
 ## Generell informasjon
 Link til Youtubevideo av frokostmøte "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel" (05.03.2020).
 https://youtu.be/vSesWj667Ck
-![Frokostmøte](https://github.com/buildingsmart-norway/maskinlesbar_v440/tree/master/Pictures/E39_breakfast.png)
+![Frokostmøte](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/E39_breakfast.png)
 
 
 **Dokumentasjon håndbok V440:**<br>
