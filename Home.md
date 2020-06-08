@@ -4,12 +4,6 @@ hjelp av en ontologi utformet i samsvar med prinsipper for semantisk Web.
 Målgruppen er først og fremst de som skal lese/anvende ontologien samt de som skal
 utvikle den videre.
 
-## Generell informasjon
-Link til Youtubevideo av frokostmøte "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel" (05.03.2020).
-https://youtu.be/vSesWj667Ck
-![Frokostmøte](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/E39_breakfast.png)
-
-
 **Dokumentasjon håndbok V440:**<br>
 [http://rdf.vegdata.no/V440/handbok/doc/index.html](http://rdf.vegdata.no/V440/handbok/doc/index.html)
 
@@ -17,3 +11,10 @@ https://youtu.be/vSesWj667Ck
 [https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/modellfiler)
 
 ![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
+
+## Generell informasjon
+Link til Youtubevideo av frokostmøte "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel" (05.03.2020).
+
+https://youtu.be/vSesWj667Ck
+![Frokostmøte](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/E39_breakfast.png)
+
