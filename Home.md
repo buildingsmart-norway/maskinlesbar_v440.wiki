@@ -13,6 +13,9 @@ utvikle den videre.
 ![Storbruen IFC](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/Storbruen.png)
 
 ## Generell informasjon - Møter<br>
+**Interoperate - Avsluttende møte**<br>
+Det vil bli avholdt et avsluttende møte i prosjektet den 30.06.2020, kl. 13:00 til 16:00, på et nærmere angitt sted. I møtet, som både gjennomføres fysisk og streames live, vil resultatet av prosjektet bli presentert gjennom deltagernes funn og testimplementeringer av teknologien i egne verktøy. Det vil også bli gjennomført premiering av beste "konsept" etter nærmere regler. Link til arrangementet publiseres så snart det er klarlagt.
+
 **Interoperate - Presentasjon TC211**<br>
 Link til Youtubevideo av Knut Jetlund, Statens vegvesen, sin gjennomgang av TC211-basert arbeide i Statens Vegvesen. TC211 er ISO-komiteen som standardiserer digital geografisk informasjon. Presentasjonen ble avholdt i forbindelse med [openLAB | interoperate] knyttet til "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel". Møtet ble avholdt på Teams den 05.06.2020.<br>
 https://youtu.be/-rBuWfAXStM
