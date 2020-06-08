@@ -18,7 +18,9 @@ Det vil bli avholdt et avsluttende møte i prosjektet den 30.06.2020, kl. 13:00 
 
 **Interoperate - Presentasjon TC211**<br>
 Link til presentasjon og Youtubevideo av Knut Jetlund, Statens vegvesen, sin gjennomgang av TC211-basert arbeide i Statens Vegvesen. TC211 er ISO-komiteen som standardiserer digital geografisk informasjon. Presentasjonen ble avholdt i forbindelse med [openLAB | interoperate] knyttet til "Åpne internettstandarder for Digitale Tvillinger innenfor Bygg og Samferdsel". Møtet ble avholdt på Teams den 05.06.2020.<br>
-https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Presentations/200605%20Standardisering%20basert%20p%C3%A5%20ISOTC211%20-%20Knut%20Jetlund%20SVV.pdf
+Presentasjon;<br>
+https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Presentations/200605%20Standardisering%20basert%20p%C3%A5%20ISOTC211%20-%20Knut%20Jetlund%20SVV.pdf<br>
+Youtubevideo;<br>
 https://youtu.be/-rBuWfAXStM
 ![Presentasjon TC211](https://github.com/buildingsmart-norway/maskinlesbar_v440/blob/master/Pictures/e39_v440_knut_jetlund_tc211.png)
 
